@@ -9,7 +9,7 @@ struct Resultado {
     bool temEspecial;
 };
 
-// Funções
+// FunÃ§oes
 bool validarTamanho(const char senha[]) {
     int tamanho = 0;
 
